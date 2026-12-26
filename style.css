@@ -1,0 +1,122 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    background: #FFF8F0;
+    font-family: 'Arial', sans-serif;
+    padding: 40px 20px;
+}
+
+.cv {
+    max-width: 850px;
+    margin: auto;
+    background: #FFFFFF;
+    padding: 40px;
+    border-radius: 18px;
+    box-shadow: 0 8px 30px rgba(164, 119, 122, 0.12);
+    border: 1px solid #E8DCC8;
+}
+
+header {
+    text-align: center;
+    background: linear-gradient(135deg, #F8C8DC, #E8DCC8);
+    color: #514548;
+    padding: 40px 25px;
+    border-radius: 14px;
+    margin-bottom: 25px;
+}
+
+.profile img {
+    width: 135px;
+    height: 135px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #FFFFFF;
+    box-shadow: 0 4px 15px #A4777A33;
+    margin-bottom: 18px;
+}
+
+h1 {
+    font-size: 32px;
+    font-weight: bold;
+    color: #684D53;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+header h3 {
+    color:  #A4777A;
+    font-size: 17px;
+    font-weight: 500;
+    margin-bottom: 12px;
+}
+
+main {
+    padding: 10px 5px;
+}
+
+section {
+    margin-top: 28px;
+    padding: 5px 0;
+}
+
+h2 {
+    color:  #A4777A;
+    font-size: 20px;
+    border-bottom: 2px solid #F8C8DC;
+    padding-bottom: 10px;
+    margin-bottom: 16px;
+    letter-spacing: 0.5px;
+}
+
+p, li {
+    line-height: 1.9;
+    color: #514548;
+    font-size: 15px;
+}
+
+ul {
+    padding-left: 25px;
+}
+
+button {
+    display: block;
+    margin: 30px auto 0;
+    padding: 13px 30px;
+    background: #A4777A;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 25px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background: var(--pink);
+    color: #684D53;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px #A4777A33;
+}
+
+@media print {
+    body {
+        padding: 0;
+        background: white;
+    }
+
+    .cv {
+        box-shadow: none;
+        border: none;
+        border-radius: 0;
+    }
+
+    button {
+        display: none;
+    }
+}
